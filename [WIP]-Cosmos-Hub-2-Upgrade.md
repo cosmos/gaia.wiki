@@ -7,4 +7,22 @@ execute the following instructions in order to verify the resulting genesis file
 
 ## Preliminary
 
-Many changes have occurred to the Cosmos SDK and the Gaia application since the latest major upgrade (`cosmoshub-2`). These changes notably consist of many new features, protocol changes, and application structural changes that favor developer ergonomics and application development.
+Many changes have occurred to the Cosmos SDK and the Gaia application since the
+latest major upgrade (`cosmoshub-2`). These changes notably consist of many new
+features, protocol changes, and application structural changes that favor developer
+ergonomics and application development.
+
+First and foremost, the Cosmos SDK and the Gaia application have been split into
+separate repositories. This allows for both the Cosmos SDK and Gaia to evolve naturally
+and independently. Thus, any future releases of Gaia going forward, including this one,
+will be built and tagged from this repository not the Cosmos SDK.
+
+## Risks
+
+As a validator performing the upgrade procedure on your consensus nodes carries a heightened risk of double-signing and being slashed. The most important piece of this procedure is verifying your software version and genesis file hash before starting your validator and signing.
+
+The riskiest thing a validator can do is discover that they made a mistake and repeat the upgrade procedure again during the network startup. If you discover a mistake in the process, the best thing to do wait for the network to start before correcting it. If they network is halted and you have started with a different genesis file than the expected one, seek advice from a Tendermint developer before resetting your validator.
+
+## Upgrade Procedure
+
+TODO
