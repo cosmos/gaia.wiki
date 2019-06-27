@@ -23,8 +23,14 @@ Since the Cosmos SDK and Gaia have now been split into separate repositories, th
 versioning will also naturally diverge. In an attempt to decrease community confusion and strive for
 semantic versioning, the [Cosmos SDK](https://github.com/cosmos/cosmos-sdk/) will continue
 on its current versioning path (i.e. v0.36.x ) and the [Gaia](https://github.com/cosmos/gaia)
-application will become v1.0.0. [Gaia](https://github.com/cosmos/gaia) application v1.0.0 is
-what full node operators will upgrade to and run in this next major upgrade.
+application will become v1.0.0. 
+
+__[Gaia](https://github.com/cosmos/gaia) application v1.0.0 is
+what full node operators will upgrade to and run in this next major upgrade__.
+
+## Major Updates
+
+TODO
 
 ## Risks
 
@@ -34,4 +40,37 @@ The riskiest thing a validator can do is discover that they made a mistake and r
 
 ## Upgrade Procedure
 
-TODO
+__Note__: It is assumed you are currently operating a full-node running v0.34.6+ of the _Cosmos SDK_.
+
+
+- The version/commit hash of Gaia v1.0.0: TBD
+- The upgrade height as agreed upon by governance: TBD
+
+1. Verify you are currently running the correct version (v0.34.6+) of the _Cosmos SDK_:
+
+```shell
+$ gaiad version --long
+cosmos-sdk: 0.34.6
+git commit: 80234baf91a15dd9a7df8dca38677b66b8d148c1
+vendor hash: f60176672270c09455c01e9d880079ba36130df4f5cd89df58b6701f50b13aad
+build tags: netgo ledger
+go version go1.12.2 linux/amd64
+```
+
+2. Export existing state from `cosmoshub-2` 
+
+```shell
+$ gaiad export --for-zero-height --height=<upgradeHeight> > cosmoshub_2_genesis_export.json
+```
+
+3. Verify the SHA256 of the (sorted) exported genesis file:
+
+```shell
+$ jq -S -c -M '' cosmoshub_2_genesis_export.json | shasum -a 256
+TBD  cosmoshub_2_genesis_export.json
+```
+
+4. At this point you now have a valid exported genesis state. All further steps now require
+the v0.36.0 release of the SDK (for the migration) AND v1.0.0 of Gaia.
+
+TODO...
