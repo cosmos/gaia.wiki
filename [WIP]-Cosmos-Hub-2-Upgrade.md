@@ -19,6 +19,13 @@ and independently. Thus, any future [releases](https://github.com/cosmos/gaia/re
 of Gaia going forward, including this one, will be built and tagged from this
 repository not the Cosmos SDK.
 
+Since the Cosmos SDK and Gaia have now been split into separate repositories, their
+versioning will also diverge. In an attempt to decrease community confusion and strive for
+semantic versioning, the [Cosmos SDK](https://github.com/cosmos/cosmos-sdk/) will continue
+on its current versioning path (i.e. v0.36.x ) and the [Gaia](https://github.com/cosmos/gaia)
+application will become v1.0.0. [Gaia](https://github.com/cosmos/gaia) application v1.0.0 is
+what full node operators will upgrade to and run in this next major upgrade.
+
 ## Risks
 
 As a validator performing the upgrade procedure on your consensus nodes carries a heightened risk of double-signing and being slashed. The most important piece of this procedure is verifying your software version and genesis file hash before starting your validator and signing.
