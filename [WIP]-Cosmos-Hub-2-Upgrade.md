@@ -7,13 +7,14 @@ execute the following instructions in order to verify the resulting genesis file
 
 ## Preliminary
 
-Many changes have occurred to the Cosmos SDK and the Gaia application since the
-latest major upgrade (`cosmoshub-2`). These changes notably consist of many new
-features, protocol changes, and application structural changes that favor developer
-ergonomics and application development.
+Many changes have occurred to the Cosmos SDK and the Gaia application since the latest
+major upgrade (`cosmoshub-2`). These changes notably consist of many new features,
+protocol changes, and application structural changes that favor developer ergonomics
+and application development.
 
-First and foremost, the Cosmos SDK and the Gaia application have been split into
-separate repositories. This allows for both the Cosmos SDK and Gaia to evolve naturally
+First and foremost, the [Cosmos SDK](https://github.com/cosmos/cosmos-sdk/) and the
+[Gaia](https://github.com/cosmos/gaia) application have been split into separate
+repositories. This allows for both the Cosmos SDK and Gaia to evolve naturally
 and independently. Thus, any future releases of Gaia going forward, including this one,
 will be built and tagged from this repository not the Cosmos SDK.
 
