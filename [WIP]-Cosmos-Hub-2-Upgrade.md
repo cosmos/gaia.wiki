@@ -15,8 +15,9 @@ and application development.
 First and foremost, the [Cosmos SDK](https://github.com/cosmos/cosmos-sdk/) and the
 [Gaia](https://github.com/cosmos/gaia) application have been split into separate
 repositories. This allows for both the Cosmos SDK and Gaia to evolve naturally
-and independently. Thus, any future releases of Gaia going forward, including this one,
-will be built and tagged from this repository not the Cosmos SDK.
+and independently. Thus, any future [releases](https://github.com/cosmos/gaia/releases)
+of Gaia going forward, including this one, will be built and tagged from this
+repository not the Cosmos SDK.
 
 ## Risks
 
