@@ -20,7 +20,7 @@ of Gaia going forward, including this one, will be built and tagged from this
 repository not the Cosmos SDK.
 
 Since the Cosmos SDK and Gaia have now been split into separate repositories, their
-versioning will also diverge. In an attempt to decrease community confusion and strive for
+versioning will also naturally diverge. In an attempt to decrease community confusion and strive for
 semantic versioning, the [Cosmos SDK](https://github.com/cosmos/cosmos-sdk/) will continue
 on its current versioning path (i.e. v0.36.x ) and the [Gaia](https://github.com/cosmos/gaia)
 application will become v1.0.0. [Gaia](https://github.com/cosmos/gaia) application v1.0.0 is
