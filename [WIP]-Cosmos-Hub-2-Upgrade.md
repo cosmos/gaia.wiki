@@ -94,4 +94,17 @@ go version go1.12.2 linux/amd64
 $ gaiad migrate v0.36 cosmoshub_2_genesis_export.json > genesis.json
 ```
 
-7. Move the new `genesis.json` to your gaiad `config/` directory
+7. Verify the SHA256 of the final genesis JSON:
+
+```shell
+$ sha256sum genesis.json
+TODO  genesis.json
+```
+
+8. Reset state
+
+```shell
+$ gaiad unsafe-reset-all
+```
+
+9. Move the new `genesis.json` to your gaiad `config/` directory
