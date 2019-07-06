@@ -70,7 +70,28 @@ $ jq -S -c -M '' cosmoshub_2_genesis_export.json | shasum -a 256
 TBD  cosmoshub_2_genesis_export.json
 ```
 
-4. At this point you now have a valid exported genesis state. All further steps now require
-the v0.36.0 release of the SDK (for the migration) AND v1.0.0 of Gaia.
+4. At this point you now have a valid exported genesis state! All further steps now require
+v1.0.0 of [Gaia](https://github.com/cosmos/gaia).
 
-TODO...
+```shell
+git checkout v1.0.0; make install
+```
+
+5. Verify you are currently running the correct version (v1.0.0) of the _Gaia_:
+
+```shell
+$ gaiad version --long
+cosmos-sdk: 1.0.0
+git commit: TODO
+vendor hash: TODO
+build tags: netgo ledger
+go version go1.12.2 linux/amd64
+```
+
+6. Migrate exported state from the current v0.34.6+ version to the new v1.0.0 version:
+
+```shell
+$ gaiad migrate v0.36 cosmoshub_2_genesis_export.json > genesis.json
+```
+
+7. Move the new `genesis.json` to your gaiad `config/` directory
