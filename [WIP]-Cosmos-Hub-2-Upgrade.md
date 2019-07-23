@@ -107,4 +107,10 @@ TODO  genesis.json
 $ gaiad unsafe-reset-all
 ```
 
-9. Move the new `genesis.json` to your gaiad `config/` directory
+9. Move the new `genesis.json` to your `.gaiad/config/` directory
+
+10. Replace the `db_backend` on `.gaiad/config/config.toml` to:
+
+```toml
+db_backend = "goleveldb"
+```
