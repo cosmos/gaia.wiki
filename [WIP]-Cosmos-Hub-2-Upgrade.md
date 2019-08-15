@@ -5,6 +5,11 @@ must take in order to upgrade from `cosmoshub-2` to `cosmoshub-3`. The Cosmos te
 will post an official updated genesis file, but it is recommended that validators
 execute the following instructions in order to verify the resulting genesis file.
 
+* [Preliminary](#preliminary)
+* [Major Updates](#major-updates)
+* [Risks](#risks)
+* [Upgrade Procedure](#upgrade-procedure)
+
 ## Preliminary
 
 Many changes have occurred to the Cosmos SDK and the Gaia application since the latest
