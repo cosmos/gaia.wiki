@@ -30,7 +30,12 @@ what full node operators will upgrade to and run in this next major upgrade__.
 
 ## Major Updates
 
-TODO
+There are many notable features and changes in the upcoming release of the SDK. Many of these are discussed at a high level in July's Cosmos development update found [here](https://blog.cosmos.network/cosmos-development-update-july-2019-8df2ade5ba0a).
+
+Some of the biggest changes to take note on when upgrading as a developer or client are the the following:
+
+- Tagging/Events: The entire system of what we used to call tags has been replaced by a more robust and flexible system called events. Any client that depended on querying or subscribing to tags should take note on the new format as old queries will not work and must be updated. More in depth docs on the events system can be found [here](https://github.com/tendermint/tendermint/blob/master/rpc/core/events.go). In addition, each module documents its own events in the specs.
+- Height Queries: Both the CLI and REST clients now (re-)enable height queries via the `--height` and `?height` arguments respectively. A few important aspects to keep in mind are that height queries against pruning nodes will return errors when a pruned height is queried against. When no height is provided, the latest height will be used by default keeping current behavior intact. In addition, many REST responses now wrap the query results in a new structure `{"height": ..., "result": ...}`. That is, the height is now returned to the client for which the resource was queried at. 
 
 ## Risks
 
@@ -60,7 +65,7 @@ go version go1.12.2 linux/amd64
 2. Export existing state from `cosmoshub-2` 
 
 ```shell
-$ gaiad export --for-zero-height --height=<upgradeHeight> > cosmoshub_2_genesis_export.json
+$ gaiad export --for-zero-height --height=TBD > cosmoshub_2_genesis_export.json
 ```
 
 3. Verify the SHA256 of the (sorted) exported genesis file:
