@@ -1,7 +1,7 @@
 # Instructions
 
 The following document describes the necessary steps involved that full-node operators
-must take in order to upgrade from `cosmoshub-2` to `cosmoshub-3`. The Cosmos team
+must take in order to upgrade from `cosmoshub-2` to `cosmoshub-3`. The Tendermint team
 will post an official updated genesis file, but it is recommended that validators
 execute the following instructions in order to verify the resulting genesis file.
 
@@ -46,7 +46,7 @@ Some of the biggest changes to take note on when upgrading as a developer or cli
 
 As a validator performing the upgrade procedure on your consensus nodes carries a heightened risk of double-signing and being slashed. The most important piece of this procedure is verifying your software version and genesis file hash before starting your validator and signing.
 
-The riskiest thing a validator can do is discover that they made a mistake and repeat the upgrade procedure again during the network startup. If you discover a mistake in the process, the best thing to do wait for the network to start before correcting it. If they network is halted and you have started with a different genesis file than the expected one, seek advice from a Tendermint developer before resetting your validator.
+The riskiest thing a validator can do is discover that they made a mistake and repeat the upgrade procedure again during the network startup. If you discover a mistake in the process, the best thing to do is wait for the network to start before correcting it. If the network is halted and you have started with a different genesis file than the expected one, seek advice from a Tendermint developer before resetting your validator.
 
 ## Upgrade Procedure
 
