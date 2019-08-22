@@ -87,7 +87,7 @@ v2.0.0 of [Gaia](https://github.com/cosmos/gaia).
 git checkout v2.0.0; make install
 ```
 
-5. Verify you are currently running the correct version (v1.0.0) of the _Gaia_:
+5. Verify you are currently running the correct version (v2.0.0) of the _Gaia_:
 
 ```shell
 $ gaiad version --long
