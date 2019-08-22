@@ -28,9 +28,9 @@ Since the Cosmos SDK and Gaia have now been split into separate repositories, th
 versioning will also naturally diverge. In an attempt to decrease community confusion and strive for
 semantic versioning, the [Cosmos SDK](https://github.com/cosmos/cosmos-sdk/) will continue
 on its current versioning path (i.e. v0.36.x ) and the [Gaia](https://github.com/cosmos/gaia)
-application will become v1.0.0. 
+application will become v2.0.0. 
 
-__[Gaia](https://github.com/cosmos/gaia) application v1.0.0 is
+__[Gaia](https://github.com/cosmos/gaia) application v2.0.0 is
 what full node operators will upgrade to and run in this next major upgrade__.
 
 ## Major Updates
@@ -53,7 +53,7 @@ The riskiest thing a validator can do is discover that they made a mistake and r
 __Note__: It is assumed you are currently operating a full-node running v0.34.6+ of the _Cosmos SDK_.
 
 
-- The version/commit hash of Gaia v1.0.0: `f5b80b1060a175a4f33a4b6050548221d398a257`
+- The version/commit hash of Gaia v2.0.0: `3c70fee433956ba32e35705193a5f7a7d5b63277`
 - The upgrade height as agreed upon by governance: **TBD**
 
 1. Verify you are currently running the correct version (v0.34.6+) of the _Cosmos SDK_:
@@ -81,10 +81,10 @@ TBD  cosmoshub_2_genesis_export.json
 ```
 
 4. At this point you now have a valid exported genesis state! All further steps now require
-v1.0.0 of [Gaia](https://github.com/cosmos/gaia).
+v2.0.0 of [Gaia](https://github.com/cosmos/gaia).
 
 ```shell
-git checkout v1.0.0; make install
+git checkout v2.0.0; make install
 ```
 
 5. Verify you are currently running the correct version (v1.0.0) of the _Gaia_:
@@ -94,13 +94,13 @@ $ gaiad version --long
 name: gaia
 server_name: gaiad
 client_name: gaiacli
-version: 1.0.0
-commit: f5b80b1060a175a4f33a4b6050548221d398a257
+version: 2.0.0
+commit: 3c70fee433956ba32e35705193a5f7a7d5b63277
 build_tags: netgo,ledger
 go: go version go1.12.8 darwin/amd64
 ```
 
-6. Migrate exported state from the current v0.34.6+ version to the new v1.0.0 version:
+6. Migrate exported state from the current v0.34.6+ version to the new v2.0.0 version:
 
 ```shell
 $ gaiad migrate v0.36 cosmoshub_2_genesis_export.json > genesis.json
