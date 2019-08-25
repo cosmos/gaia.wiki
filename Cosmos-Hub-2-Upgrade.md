@@ -132,3 +132,9 @@ $ gaiad unsafe-reset-all
 ```toml
 db_backend = "goleveldb"
 ```
+
+11. Note, if you have any application configuration in `gaiad.toml`, that file has now been renamed to `app.toml`:
+
+```shell
+$ mv .gaiad/config/gaiad.toml .gaiad/config/app.toml
+```
