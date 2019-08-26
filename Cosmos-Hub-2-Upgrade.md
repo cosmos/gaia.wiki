@@ -102,6 +102,8 @@ go: go version go1.12.8 darwin/amd64
 
 6. Migrate exported state from the current v0.34.6+ version to the new v2.0.0 version:
 
+**NOTE**: The `migrate` command takes an input genesis state and migrates it to a targeted version. Both v0.36 and v0.37 are compatible as far as state structure is concerned.
+
 ```shell
 $ gaiad migrate v0.36 cosmoshub_2_genesis_export.json > genesis.json
 ```
