@@ -48,6 +48,12 @@ As a validator performing the upgrade procedure on your consensus nodes carries 
 
 The riskiest thing a validator can do is discover that they made a mistake and repeat the upgrade procedure again during the network startup. If you discover a mistake in the process, the best thing to do is wait for the network to start before correcting it. If the network is halted and you have started with a different genesis file than the expected one, seek advice from a Tendermint developer before resetting your validator.
 
+## Recovery
+
+Prior to exporting `cosmoshub-2` state, validators are encouraged to take a full data snapshot at the export height before proceeding. Snapshotting depends heavily on infrastructure, but generally this can be done by backing up the `.gaiacli` and `.gaiad` directories.
+
+In the event that the upgrade does not succeed, validators and operators must downgrade back to v0.34.6+ of the _Cosmos SDK_ and restore to their latest snapshot before restarting their nodes.
+
 ## Upgrade Procedure
 
 __Note__: It is assumed you are currently operating a full-node running v0.34.6+ of the _Cosmos SDK_.
@@ -71,7 +77,9 @@ build tags: netgo ledger
 go version go1.12.2 linux/amd64
 ```
 
-2. Export existing state from `cosmoshub-2` 
+2. Export existing state from `cosmoshub-2`
+
+**NOTE**: It is recommended for validators and operators to take a full data snapshot at the export height before proceeding in case the upgrade does not go as planned or if not enough voting power comes online in a sufficient and agreed upon amount of time. In such a case, the chain will fallback to continue operating `cosmoshub-2`. See [Recovery](#recovery) for details on how to proceed.
 
 ```shell
 $ gaiad export --for-zero-height --height=TBD > cosmoshub_2_genesis_export.json
