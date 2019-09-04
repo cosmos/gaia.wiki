@@ -155,7 +155,7 @@ $ mv .gaiad/config/gaiad.toml .gaiad/config/app.toml
 ```
 
 
-## Notes for Service Provider
+## Notes for Service Providers
 
 1. The transition from `cosmoshub-2` to `cosmoshub-3` contains an unusual amount of API breakage. After this upgrade will maintain the CosmosSDK API stability guarantee to avoid breaking APIs for at least 6 months and hopefully long.
 
