@@ -9,7 +9,7 @@ execute the following instructions in order to verify the resulting genesis file
 * [Major Updates](#major-updates)
 * [Risks](#risks)
 * [Upgrade Procedure](#upgrade-procedure)
-* [Notes for Service Providers](#service-providers)
+* [Notes for Service Providers](#notes-for-service-providers)
 
 ## Preliminary
 
