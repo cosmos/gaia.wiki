@@ -9,6 +9,7 @@ execute the following instructions in order to verify the resulting genesis file
 * [Major Updates](#major-updates)
 * [Risks](#risks)
 * [Upgrade Procedure](#upgrade-procedure)
+* [Notes for Service Providers](#service-providers)
 
 ## Preliminary
 
@@ -152,3 +153,16 @@ db_backend = "goleveldb"
 ```shell
 $ mv .gaiad/config/gaiad.toml .gaiad/config/app.toml
 ```
+
+
+## Notes for Service Provider
+
+1. The transition from `cosmoshub-2` to `cosmoshub-3` contains an unusual amount of API breakage. After this upgrade will maintain the CosmosSDK API stability guarantee to avoid breaking APIs for at least 6 months and hopefully long.
+
+2. Anyone running signing infrastructure(wallets and exchanges) should be conscious that the `type:` field on `StdTx` will have changed from `"type":"auth/StdTx","value":...` to  `"type":"cosmos-sdk/StdTx","value":...`
+
+3. As mentioned in the notes and changelong, many queries to cosmos cli are wrapped with `height` fields now.
+
+4. We highly recommend standing up a [testnet](https://github.com/cosmos/gaia/blob/master/docs/deploy-testnet.md) with the `gaia-2.0` release or joining the gaia-13006 testnet. More info for joining the testnet can be found in the [riot validator room](https://riot.im/app/#/room/#cosmos-validators:matrix.org).
+
+
