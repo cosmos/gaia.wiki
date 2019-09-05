@@ -165,4 +165,6 @@ $ mv .gaiad/config/gaiad.toml .gaiad/config/app.toml
 
 4. We highly recommend standing up a [testnet](https://github.com/cosmos/gaia/blob/master/docs/deploy-testnet.md) with the `gaia-2.0` release or joining the gaia-13006 testnet. More info for joining the testnet can be found in the [riot validator room](https://riot.im/app/#/room/#cosmos-validators:matrix.org).
 
+5. We expect that developers with iOS or Android based apps may have to notify their users of downtime and ship an upgrade for cosmoshub-3 compatibility unless they have some kind of switch they can throw for the new tx formats. Server side applications should experience briefer service interruptions and be able to just spin up new nodes and migrate to the new apis 
+
 
