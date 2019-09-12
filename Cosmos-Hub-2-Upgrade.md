@@ -127,14 +127,27 @@ $ gaiad migrate v0.36 cosmoshub_2_genesis_export.json > genesis.json
 $ cat genesis.json | jq '.app_state["staking"]["params"]["max_validators"]=125' > tmp_genesis.json && mv tmp_genesis.json genesis.json
 ```
 
-8. Verify the SHA256 of the final genesis JSON:
+8. Set the genesis time.
+
+Genesis time should be computed relative to the blocktime of 1,933,000. 
+
+The genesis time shall be the blocktime of 1,933,000 + 60 minutes with the subseconds truncated.
+
+An example shell command to compute this values is
+```shell
+curl https://stargate.cosmos.network:26657/block\?height\=1933000 | jq -r '.result["block_meta"]["header"]["time"]'|xargs -0 date -v +60M  -j  -f "%Y-%m-%dT%H:%M:%S" +"%Y-%m-%dT%H:%M:%SZ"
+```
+
+`  "genesis_time"` in genesis.json should be set to the output value.
+
+9. Verify the SHA256 of the final genesis JSON:
 
 ```shell
 $ jq -S -c -M '' genesis.json | shasum -a 256
 TODO  genesis.json
 ```
 
-9. Reset state
+10. Reset state
 
 ```shell
 $ gaiad unsafe-reset-all
@@ -142,13 +155,13 @@ $ gaiad unsafe-reset-all
 
 10. Move the new `genesis.json` to your `.gaiad/config/` directory
 
-10. Replace the `db_backend` on `.gaiad/config/config.toml` to:
+11. Replace the `db_backend` on `.gaiad/config/config.toml` to:
 
 ```toml
 db_backend = "goleveldb"
 ```
 
-11. Note, if you have any application configuration in `gaiad.toml`, that file has now been renamed to `app.toml`:
+12. Note, if you have any application configuration in `gaiad.toml`, that file has now been renamed to `app.toml`:
 
 ```shell
 $ mv .gaiad/config/gaiad.toml .gaiad/config/app.toml
