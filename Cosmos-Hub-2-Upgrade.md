@@ -5,6 +5,8 @@ must take in order to upgrade from `cosmoshub-2` to `cosmoshub-3`. The Tendermin
 will post an official updated genesis file, but it is recommended that validators
 execute the following instructions in order to verify the resulting genesis file.
 
+There is a strong social consensus around proposal 16 on cosmoshub-2. This indicates that the upgrade procedure should be performed on Sept 24th on block 1,933,000.
+
 * [Preliminary](#preliminary)
 * [Major Updates](#major-updates)
 * [Risks](#risks)
