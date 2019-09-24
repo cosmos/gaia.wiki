@@ -135,7 +135,7 @@ Genesis time should be computed relative to the blocktime of 1,933,000.
 
 The genesis time shall be the blocktime of 1,933,000 + 60 minutes with the subseconds truncated.
 
-An example shell command to compute this values is
+An example shell command(tested on OS X Mojave) to compute this values is
 ```shell
 curl https://stargate.cosmos.network:26657/block\?height\=1933000 | jq -r '.result["block_meta"]["header"]["time"]'|xargs -0 date -v +60M  -j  -f "%Y-%m-%dT%H:%M:%S" +"%Y-%m-%dT%H:%M:%SZ"
 ```
