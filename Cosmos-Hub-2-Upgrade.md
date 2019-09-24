@@ -85,7 +85,7 @@ go version go1.12.2 linux/amd64
 **NOTE**: It is recommended for validators and operators to take a full data snapshot at the export height before proceeding in case the upgrade does not go as planned or if not enough voting power comes online in a sufficient and agreed upon amount of time. In such a case, the chain will fallback to continue operating `cosmoshub-2`. See [Recovery](#recovery) for details on how to proceed.
 
 ```shell
-$ gaiad export --for-zero-height --height=TBD > cosmoshub_2_genesis_export.json
+$ gaiad export --for-zero-height --height=1933000 > cosmoshub_2_genesis_export.json
 ```
 
 3. Verify the SHA256 of the (sorted) exported genesis file:
