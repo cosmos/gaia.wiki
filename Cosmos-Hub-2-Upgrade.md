@@ -92,7 +92,7 @@ $ gaiad export --for-zero-height --height=1933000 > cosmoshub_2_genesis_export.j
 
 ```shell
 $ jq -S -c -M '' cosmoshub_2_genesis_export.json | shasum -a 256
-TBD  cosmoshub_2_genesis_export.json
+3162143a33946893cc8697ddfb0b2e648a8d91b7636e31b50841ee74092cb477  cosmoshub_2_genesis_export.json
 ```
 
 4. At this point you now have a valid exported genesis state! All further steps now require
