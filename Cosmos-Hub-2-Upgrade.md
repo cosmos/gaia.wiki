@@ -120,7 +120,7 @@ go: go version go1.12.8 darwin/amd64
 **NOTE**: The `migrate` command takes an input genesis state and migrates it to a targeted version. Both v0.36 and v0.37 are compatible as far as state structure is concerned.
 
 ```shell
-$ gaiad migrate v0.36 cosmoshub_2_genesis_export.json > genesis.json
+$ gaiad migrate v0.36 cosmoshub_2_genesis_export.json --chain-id=cosmoshub-3 > genesis.json
 ```
 
 7. Now we must update all parameters that have been agreed upon through governance. There is only a single parameter, `max_validators`, that we're upgrading based on [proposal 10](https://www.mintscan.io/proposals/10)
