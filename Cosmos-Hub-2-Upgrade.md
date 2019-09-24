@@ -65,9 +65,9 @@ __Note__: It is assumed you are currently operating a full-node running v0.34.6+
 - The version/commit hash of Gaia v2.0.0: `3c70fee433956ba32e35705193a5f7a7d5b63277`
 - The upgrade height as agreed upon by governance: **1,933,000**
 - You may obtain the canonical UTC timestamp of the exported block by any of the following methods:
-  - Block explorer (e.g. [Hubble](https://hubble.figment.network/cosmos/chains/cosmoshub-2/blocks/1823000?format=json&kind=block))
-  - Through manually querying an RPC node (e.g. `/block?height=1823000`)
-  - Through manually querying a Gaia REST client (e.g. `/blocks/1823000`)
+  - Block explorer (e.g. [Hubble](https://hubble.figment.network/cosmos/chains/cosmoshub-2/blocks/1933000?format=json&kind=block))
+  - Through manually querying an RPC node (e.g. `/block?height=1933000`)
+  - Through manually querying a Gaia REST client (e.g. `/blocks/1933000`)
 
 1. Verify you are currently running the correct version (v0.34.6+) of the _Cosmos SDK_:
 
