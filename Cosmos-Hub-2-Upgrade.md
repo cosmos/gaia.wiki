@@ -146,7 +146,7 @@ curl https://stargate.cosmos.network:26657/block\?height\=1933000 | jq -r '.resu
 
 ```shell
 $ jq -S -c -M '' genesis.json | shasum -a 256
-TODO  genesis.json
+3b38465931f57b004cef4196c77d8fd4d78c6a7ea1d0d23dc784ce65b7856a09  genesis.json
 ```
 
 10. Reset state
