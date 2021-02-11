@@ -7,6 +7,7 @@ AMM Review
   - [ ] Integration requirements
   - [ ] [CLI](https://github.com/tendermint/liquidity/blob/develop/doc/client.md
 - [ ] Maintainer
+  - [ ] Lead developer
   - [ ] Handoff requirements
 
 - [ ] Downstream partner
