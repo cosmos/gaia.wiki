@@ -41,7 +41,7 @@ Support
 
 Development
 - [ ] [Integration requirements](https://github.com/regen-network/regen-ledger/issues/253)
-  - [ ] [CLI](https://github.com/tendermint/liquidity/blob/develop/doc/client.md)
+  - [ ] CLI
 - [ ] Testing
   - [x] [Simulations](https://github.com/cosmos/cosmos-sdk/tree/master/x/feegrant/simulation)
   - [ ] Testing by core dev teams
