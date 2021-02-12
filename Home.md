@@ -7,5 +7,6 @@
 * [Gaia Roadmap](https://github.com/cosmos/gaia/projects/6)
 
 ### Module Checklists
-  * [AMM](./Hub-Module-Readiness-Checklist:-AMM)
-  * [Fee grants](./Hub-Module-Readiness-Checklist:-Fee-Grants)
+* [AMM](./Hub-Module-Readiness-Checklist:-AMM)
+* [Fee grants](./Hub-Module-Readiness-Checklist:-Fee-Grants)
+* [Blank Template](Hub-Module-Readiness-Checklist-(Blank))
