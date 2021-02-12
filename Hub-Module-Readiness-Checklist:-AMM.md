@@ -39,7 +39,7 @@ Teams
 Development
 
 - [ ] [Integration requirements](https://github.com/regen-network/regen-ledger/issues/253)
-  - [ ] [CLI](https://github.com/tendermint/liquidity/blob/develop/doc/client.md
+  - [ ] [CLI](https://github.com/tendermint/liquidity/blob/develop/doc/client.md)
 
 - [ ] Testing
   - [ ] Simulations
