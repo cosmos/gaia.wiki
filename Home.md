@@ -1,6 +1,6 @@
 Welcome to the gaia wiki!
 
-* [Migration Instructions](https://github.com/cosmos/gaia/tree/master/docs/migration)
+* [Migration Instructions](https://github.com/cosmos/gaia/tree/main/docs/migration)
 
 Upcoming Hub Modules
 
