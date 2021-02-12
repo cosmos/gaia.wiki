@@ -7,6 +7,7 @@ The proposed module does ...
 - [ ] Documentation
 - [ ] Light Paper
 - [ ] Repository
+- [ ] Demo
 
 Continuity
   - [ ] Developer: 
