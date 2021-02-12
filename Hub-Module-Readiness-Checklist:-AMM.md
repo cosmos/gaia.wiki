@@ -42,7 +42,7 @@ Development
   - [ ] [CLI](https://github.com/tendermint/liquidity/blob/develop/doc/client.md
 
 - [ ] Testing
-  - [ ] [Simulations (pending milestone 2)](https://github.com/tendermint/liquidity/blob/develop/x/liquidity/simulation/params.go)
+  - [ ] Simulations
   - [ ] Testing by core dev teams
   - [ ] Testing by partners
 
