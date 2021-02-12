@@ -4,17 +4,16 @@ Hub Module Readiness Checklist: AMM
 - [x] [Documentation](https://github.com/tendermint/liquidity/blob/develop/doc/Liquidity%20Module%20V1%20-%20Mechanism%20Explained.pdf)
 - [x] [Light Paper](https://github.com/tendermint/liquidity)
 
-Teams 
-
-- [ ] Continuity
+Continuity
   - [ ] Developer: B-Harvest
   - [ ] Maintainer: B-Harvest
   - [ ] Handoff requirements: none
 
-
-- [ ] Integration partner: Sommelier
+Integrations
+  - [ ] Integration partner: Sommelier
   - [ ] Downstream user impact report
   - [ ] Support and training requirements
+  - [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
 
 - [ ] Upstream partner
   - [ ] Impact report
