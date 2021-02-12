@@ -1,8 +1,11 @@
 Hub Module Readiness Checklist: AMM
 
+"The Liquidity Module is a new Cosmos SDK module that allows the implementation of a token DEX on any Cosmos SDK based network. It will enable any user to create a liquidity pool with a pair of tokens, provide liquidity by depositing reserve tokens into the liquidity pool, and trade tokens using the liquidity pool."
+
 - [x] [Specification](https://github.com/tendermint/liquidity/tree/develop/x/liquidity/spec)
 - [x] [Documentation](https://github.com/tendermint/liquidity/blob/develop/doc/Liquidity%20Module%20V1%20-%20Mechanism%20Explained.pdf)
 - [x] [Light Paper](https://github.com/tendermint/liquidity)
+- [x] [Repository](https://github.com/tendermint/liquidity)
 
 Continuity
   - [ ] Developer: B-Harvest
@@ -11,6 +14,7 @@ Continuity
   - [ ] Support and training requirements: none
 
 Integrations
+  - [x] [Gaia integration](https://github.com/b-harvest/gaia)
   - [ ] Integration partner: Sommelier
   - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
   - [ ] Downstream user impact report
