@@ -13,7 +13,7 @@ Integrations
   - [ ] Integration partner: Sommelier
   - [ ] Downstream user impact report
   - [ ] Support and training requirements
-  - [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
+  - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
 
 - [ ] Upstream partner
   - [ ] Impact report
