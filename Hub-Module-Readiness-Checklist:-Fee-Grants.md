@@ -9,7 +9,7 @@ Hub Module Readiness Checklist: Fee Grants
 - [x] [Repository](https://github.com/cosmos/cosmos-sdk/tree/master/x/feegrant)
 
 Continuity
-  - [ ] Developer: Regen Networks
+  - [x] Developer: Regen Networks
   - [ ] Maintainer: Regen Networks
   - [ ] Handoff requirements: none
   - [ ] Support and training requirements: none
