@@ -14,17 +14,15 @@ Integrations
   - [ ] Downstream user impact report
   - [ ] Support and training requirements
   - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
-
-- [ ] Upstream partner
-  - [ ] Impact report
+  - [ ] Upstream partner impact report
   - [ ] Inter-module dependence, e.g., pegs  
 
-- [ ] Governance
+Governance
   - [ ] [Hub governance proposal](https://forum.cosmos.network/t/governance-proposal-to-adopt-the-liquidity-module-onto-the-cosmos-hub/4368?u=bharvest)
   - [ ] Core community governance
   - [ ] Steering community
 
-- [ ] Research
+Research
   - [ ] Working Group/Interest Group and Charter
   - [ ] Questions
   - [ ] Formalisms
