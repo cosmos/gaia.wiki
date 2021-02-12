@@ -4,5 +4,5 @@ Welcome to the gaia wiki!
 
 Upcoming Hub Modules
 
-* [AMM](Hub-Module-Readiness-Checklist:-AMM)
-* [Fee grants](Hub-Module-Readiness-Checklist:-Fee-Grants)
+* [AMM](./Hub-Module-Readiness-Checklist:-AMM)
+* [Fee grants](./Hub-Module-Readiness-Checklist:-Fee-Grants)
