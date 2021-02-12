@@ -5,4 +5,4 @@
 ## Upcoming Hub Modules
 
 * [Gaia roadmap](https://github.com/cosmos/gaia/projects/6)
-* [Module checklists](Hub-Module-Readiness-Checklists)
+* [Module release checklists](Hub-Module-Readiness-Checklists)
