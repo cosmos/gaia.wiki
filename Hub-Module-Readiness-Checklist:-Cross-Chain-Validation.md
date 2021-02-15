@@ -1,32 +1,13 @@
 Hub Module Readiness Checklist: Cross Chain Validation
 
-Description
+Cross Chain Validation allows the staking token on one chain to be used for the qualification of a validator set on another chain.
 
+Definition
 - [ ] ADR
 - [ ] Specification
 - [ ] Documentation
 - [ ] Light Paper
 - [ ] Repository
-
-Continuity
-  - [ ] Developer: 
-  - [ ] Maintainer: 
-  - [ ] Handoff requirements:
-  - [ ] Support and training requirements:
-
-Integrations
-  - [ ] Gaia integration
-  - [ ] Integration partner:
-  - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
-  - [ ] Downstream user impact report
-  - [ ] Upstream partner impact report
-  - [ ] Inter-module dependence, e.g., pegs  
-
-Governance
-  - [ ] Hub governance proposal
-  - [ ] Core community governance
-  - [ ] Steering community
-  - [ ] Timelines and Roadmap
 
 Research
   - [ ] Working Group/Interest Group and Charter
@@ -34,10 +15,11 @@ Research
   - [ ] Formalisms
   - [ ] Experiments
 
-Support
-  - [ ] Technical
-  - [ ] Marketing
-  - [ ] Education
+Governance
+  - [ ] Hub governance proposal
+  - [ ] Core community governance
+  - [ ] Steering community
+  - [ ] Timelines and Roadmap
 
 Development
 - [ ] Integration requirements
@@ -54,4 +36,23 @@ Development
   - [ ] Testnets
   - [ ] Productionnets
   - [ ] Mainnets
-  
+
+Continuity
+  - [ ] Developer: 
+  - [ ] Maintainer: 
+  - [ ] Handoff requirements:
+  - [ ] Support and training requirements:
+
+Integrations
+  - [ ] Gaia integration
+  - [ ] Integration partner:
+  - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
+  - [ ] Downstream user impact report
+  - [ ] Upstream partner impact report
+  - [ ] Inter-module dependence, e.g., pegs  
+
+Support
+  - [ ] Technical
+  - [ ] Marketing
+  - [ ] Education
+
