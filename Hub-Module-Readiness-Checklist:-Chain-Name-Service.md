@@ -1,4 +1,4 @@
-Hub Module Readiness Checklist: Interchain Accounts
+Hub Module Readiness Checklist: Chain Name Service
 
 This module provides the following functionality:
 
