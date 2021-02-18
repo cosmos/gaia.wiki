@@ -5,15 +5,15 @@ This module includes two capacities:
  2) The ability to send an ICS-27 IBC packet
 
 - [ ] ADR
-- [ ] Specification
-- [ ] Documentation
-- [ ] Light Paper
-- [ ] Repository
-- [ ] Demo
+- [ ] [Specification](https://github.com/cosmos/ics/tree/master/spec/ics-027-interchain-accounts)
+- [ ] [Documentation](https://chainapsis.github.io/cosmos-sdk-interchain-account/)
+- [ ] [Repository](https://github.com/chainapsis/cosmos-sdk-interchain-account)
+(Repository due to change as it is now maintained by Interchain Gmbh.)
+- [ ] [Demo](https://github.com/chainapsis/cosmos-sdk-interchain-account/tree/demo) (This is an older demo (pre stargate). Interchain Gmbh is working on a new demo)
 
 Continuity
-  - [ ] Developer: 
-  - [ ] Maintainer: 
+  - [ ] Developer: **chainapsis**
+  - [ ] Maintainer: **Interchain GmbH**
   - [ ] Handoff requirements: 
   - [ ] Support and training requirements: 
 
