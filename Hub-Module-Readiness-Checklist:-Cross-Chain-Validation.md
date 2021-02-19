@@ -4,7 +4,7 @@ Cross Chain Validation allows the staking token on one chain to be used for the 
 
 Definition
 - [ ] ADR
-- [ ] Specification
+- [ ] [Specification](https://github.com/informalsystems/cross-chain-validation/) (incomplete)
 - [ ] Documentation
 - [ ] Light Paper
 - [ ] Repository
