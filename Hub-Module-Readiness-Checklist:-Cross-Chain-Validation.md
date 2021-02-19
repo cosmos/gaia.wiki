@@ -28,7 +28,11 @@ Development
   - [ ] Simulations
   - [ ] Testing by core dev teams
   - [ ] Testing by partners
-- [ ] Audits
+- [ ] Local scope audits
+  - [ ] Internal developer review
+  - [ ] Third-party review
+  - [ ] Bug bounty
+- [ ] Global scope audits
   - [ ] Internal developer review
   - [ ] Third-party review
   - [ ] Bug bounty
