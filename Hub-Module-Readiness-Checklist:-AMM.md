@@ -15,7 +15,7 @@ Continuity
 
 Integrations
   - [x] [Gaia integration](https://github.com/b-harvest/gaia)
-  - [ ] Integration partner: Sommelier
+  - [ ] Integration partner: JeggyJV, Althea
   - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
   - [ ] Downstream user impact report
   - [ ] Upstream partner impact report
