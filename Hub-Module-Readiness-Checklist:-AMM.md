@@ -4,7 +4,7 @@ Hub Module Readiness Checklist: AMM
 
 - [x] [Specification](https://github.com/tendermint/liquidity/tree/develop/x/liquidity/spec)
 - [x] [Documentation](https://github.com/tendermint/liquidity/blob/develop/doc/Liquidity%20Module%20V1%20-%20Mechanism%20Explained.pdf)
-- [x] [Light Paper](https://github.com/tendermint/liquidity)
+- [x] [Lite Paper](https://github.com/tendermint/liquidity/blob/develop-milestone2/doc/LiquidityModuleLitePaper.pdf)
 - [x] [Repository](https://github.com/tendermint/liquidity)
 
 Continuity
