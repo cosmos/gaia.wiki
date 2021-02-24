@@ -8,8 +8,8 @@ Hub Module Readiness Checklist: AMM
 - [x] [Repository](https://github.com/tendermint/liquidity)
 
 Continuity
-  - [ ] Developer: B-Harvest
-  - [ ] Maintainer: B-Harvest
+  - [x] Developer: B-Harvest
+  - [x] Maintainer: B-Harvest
   - [ ] Handoff requirements: none
   - [ ] Support and training requirements: none
 
