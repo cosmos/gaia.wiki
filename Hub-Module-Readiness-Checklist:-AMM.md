@@ -15,11 +15,11 @@ Continuity
 
 Integrations
   - [x] [Gaia integration](https://github.com/b-harvest/gaia)
-  - [ ] Integration partner: JeggyJV, Althea
+  - [ ] Integration partner: PeggyJV, Althea
   - [ ] [IBC Readiness](https://github.com/cosmos/stargate-launch/blob/master/ibc_readiness_matrix.md)
   - [ ] Downstream user impact report
   - [ ] Upstream partner impact report
-  - [ ] Inter-module dependence, e.g., pegs  
+  - [ ] Inter-module dependence, e.g., Gravity-Bridge/Sommelier, Relayers, Ethereum Full Node  
 
 Governance
   - [ ] [Hub governance proposal](https://forum.cosmos.network/t/governance-proposal-to-adopt-the-liquidity-module-onto-the-cosmos-hub/4368?u=bharvest)
