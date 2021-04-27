@@ -3,7 +3,7 @@ Hub Module Readiness Checklist: Gravity Bridge
 "Gravity bridge is a Cosmos SDK module that allows tokens to be bridged to and from any EVM based blockchain. Gravity bridge will allow any user to move any ERC20 compatible token from Ethereum to Cosmos as well as deploy a ERC20 representation of any asset on the Cosmos chain to utilize on Ethereum."
 
 - [ ] ADR
-- [ ] Specification [In-Progress][https://github.com/cosmos/gravity-bridge/tree/main/spec]
+- [ ] Specification [In-Progress](https://github.com/cosmos/gravity-bridge/tree/main/spec)
 - [ ] Documentation [In-Progress](https://github.com/cosmos/gravity-bridge/tree/main/design)
 - [ ] Light Paper
 - [x] [Repository](https://github.com/cosmos/gravity-bridge/)
