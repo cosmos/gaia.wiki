@@ -6,3 +6,4 @@
 
 * [Gaia roadmap](https://github.com/cosmos/gaia/projects/6)
 * [Module release checklists](Hub-Module-Readiness-Checklists)
+* [Modified Module Readiness Checklist](https://github.com/cosmos/gaia/wiki/Modified-Module-Readiness-Checklist)
